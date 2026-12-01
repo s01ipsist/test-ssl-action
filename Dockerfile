@@ -1,4 +1,4 @@
-FROM drwetter/testssl.sh:latest
+FROM drwetter/testssl.sh:3.2
 
 USER root
 
